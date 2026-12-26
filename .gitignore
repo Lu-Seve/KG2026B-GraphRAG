@@ -1,0 +1,17 @@
+*
+!*/
+!*.py
+!*.md
+!*.txt
+!results/paired.json
+!results/seed_metrics.csv
+!results/six_arms.csv
+!.gitignore
+/data/
+/logs/
+/runs/
+/graphs/
+/.venv/
+/.extlib/
+/code/upstream/
+/code/demrkg_upstream/
